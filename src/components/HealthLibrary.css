@@ -1,0 +1,138 @@
+/* -------------------------
+   Health Library Page Styles
+----------------------------*/
+
+.health-library {
+  background: linear-gradient(180deg, #000814, #001d3d);
+  color: #e0e0e0;
+  padding: 80px 60px;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* -------------------------
+   Header Section
+----------------------------*/
+.health-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.health-header h1 {
+  color: #00b4d8;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.health-header p {
+  color: #a0a0a0;
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* -------------------------
+   Articles Grid
+----------------------------*/
+.articles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px 60px; /* ✅ Adds proper vertical & horizontal spacing */
+  padding: 40px 0;
+}
+
+/* -------------------------
+   Article Cards
+----------------------------*/
+.article-card {
+  background: rgba(0, 20, 40, 0.85);
+  border: 1px solid #00b4d8;
+  border-radius: 16px;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0, 180, 216, 0.2);
+  transition: all 0.35s ease;
+  cursor: default;
+  position: relative;
+}
+
+.article-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 180, 216, 0.8);
+}
+
+/* Expanded State */
+.article-card.expanded {
+  background: rgba(0, 40, 60, 0.95);
+  box-shadow: 0 0 35px rgba(0, 180, 216, 0.9);
+}
+
+/* -------------------------
+   Texts
+----------------------------*/
+.article-card h3 {
+  color: #00b4d8;
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.article-card p {
+  color: #cfcfcf;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  transition: max-height 0.5s ease;
+  max-height: 120px;
+  overflow: hidden;
+}
+
+.article-card.expanded p {
+  max-height: 500px;
+}
+
+/* -------------------------
+   Read More Button
+----------------------------*/
+.read-more {
+  display: inline-block;
+  color: #00b4d8;
+  text-decoration: none;
+  margin-top: 15px;
+  font-weight: 600;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.read-more:hover {
+  color: #48cae4;
+  text-shadow: 0 0 8px #00b4d8;
+}
+
+/* -------------------------
+   Responsive Design
+----------------------------*/
+@media (max-width: 900px) {
+  .articles-grid {
+    gap: 30px 30px;
+  }
+
+  .article-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .health-library {
+    padding: 40px 20px;
+  }
+
+  .health-header h1 {
+    font-size: 2rem;
+  }
+
+  .article-card {
+    padding: 20px;
+  }
+}

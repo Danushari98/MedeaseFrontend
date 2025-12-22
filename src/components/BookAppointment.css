@@ -1,0 +1,126 @@
+:root {
+  --neon-blue: #00bfff;
+  --bg-dark: #000814;
+  --text-light: #ffffff;
+  --success-green: #00ffcc;
+  --error-red: #ff4c4c;
+}
+
+.book-page {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.book-container {
+  max-width: 800px;
+  width: 100%;
+  background: rgba(0, 0, 20, 0.7);
+  border: 1px solid rgba(0, 191, 255, 0.4);
+  border-radius: 12px;
+  padding: 40px 30px;
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.book-title {
+  text-align: center;
+  color: var(--neon-blue);
+  font-size: 2.2rem;
+  text-shadow: 0 0 15px var(--neon-blue);
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.book-subtitle {
+  text-align: center;
+  color: #b9b9b9;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.book-form input,
+.book-form select,
+.book-form textarea {
+  background: transparent;
+  border: 2px solid var(--neon-blue);
+  border-radius: 8px;
+  padding: 12px 15px;
+  color: var(--text-light);
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.book-form input:focus,
+.book-form select:focus,
+.book-form textarea:focus {
+  box-shadow: 0 0 15px var(--neon-blue);
+  transform: scale(1.02);
+}
+
+.book-form textarea {
+  resize: none;
+  height: 100px;
+}
+
+.book-btn {
+  background-color: var(--neon-blue);
+  color: #000;
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #00a3cc;
+  box-shadow: 0 0 20px var(--neon-blue), 0 0 40px var(--neon-blue);
+  transform: scale(1.05);
+}
+
+.error-text {
+  color: var(--error-red);
+  font-weight: bold;
+  text-align: center;
+}
+
+.success-popup {
+  background: var(--success-green);
+  color: #000;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  text-align: center;
+  box-shadow: 0 0 20px var(--success-green);
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+  .book-container {
+    padding: 25px;
+  }
+
+  .book-title {
+    font-size: 1.8rem;
+  }
+
+  .book-btn {
+    width: 100%;
+  }
+}

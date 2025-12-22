@@ -1,0 +1,13 @@
+:root {
+  --neon-blue: #00eaff;
+  --dark-bg: #0a0f1f;
+  --light-bg: #141b2d;
+  --text-light: #cce7ff;
+  --hover-glow: 0 0 10px var(--neon-blue), 0 0 20px var(--neon-blue);
+}
+
+body {
+  background: var(--dark-bg);
+  color: var(--text-light);
+  font-family: 'Poppins', sans-serif;
+}
